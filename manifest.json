@@ -1,0 +1,14 @@
+{
+    "name": "Âm Lịch",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_title": "Âm Lịch",
+        "default_popup": "popup.html"
+    },
+    "icons": {
+        "16": "amlich.png",
+        "48": "amlich.png",
+        "128": "amlich.png"
+    }
+}
